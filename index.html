@@ -4,8 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
 <meta name="theme-color" content="#0E1F1D">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Awalé">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <title>Awalé</title>
-<script src="https://sdk.crazygames.com/crazygames-sdk-v3.js"></script>
 <style>
 :root{
   --night:#0A1514;--gold:#FFD166;--gold-deep:#C9A24B;--teal:#5CC2B8;--text:#F6EEDD;
@@ -889,6 +895,7 @@ setLanguage(LANG);
 })();
 })();
 
+if('serviceWorker' in navigator)window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})});
 </script>
 </body>
 </html>
